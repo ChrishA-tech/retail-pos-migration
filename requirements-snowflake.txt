@@ -1,2 +1,0 @@
--r requirements.txt
-snowflake-connector-python>=3.18,<5
