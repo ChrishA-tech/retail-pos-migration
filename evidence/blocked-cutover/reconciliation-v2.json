@@ -1,0 +1,178 @@
+{
+  "version": 2,
+  "owner_extract_sha256": "74fc7be10fbc1fef8cbb6d69dfddc7dc4bd9412274d1f7b16391f5c8d81cc85f",
+  "metrics": [
+    "rows",
+    "units",
+    "net_pence"
+  ],
+  "stores": [
+    {
+      "store": "UK001",
+      "expected": [
+        80,
+        106,
+        14695
+      ],
+      "target": [
+        80,
+        106,
+        14695
+      ]
+    },
+    {
+      "store": "UK002",
+      "expected": [
+        79,
+        103,
+        14094
+      ],
+      "target": [
+        79,
+        103,
+        14094
+      ]
+    },
+    {
+      "store": "UK003",
+      "expected": [
+        80,
+        104,
+        14231
+      ],
+      "target": [
+        80,
+        104,
+        14231
+      ]
+    },
+    {
+      "store": "UK004",
+      "expected": [
+        80,
+        104,
+        14231
+      ],
+      "target": [
+        80,
+        104,
+        14231
+      ]
+    },
+    {
+      "store": "UK005",
+      "expected": [
+        80,
+        104,
+        14231
+      ],
+      "target": [
+        80,
+        104,
+        14231
+      ]
+    },
+    {
+      "store": "UK006",
+      "expected": [
+        80,
+        104,
+        14231
+      ],
+      "target": [
+        80,
+        104,
+        14231
+      ]
+    },
+    {
+      "store": "UK007",
+      "expected": [
+        80,
+        104,
+        14231
+      ],
+      "target": [
+        80,
+        104,
+        14231
+      ]
+    },
+    {
+      "store": "UK008",
+      "expected": [
+        81,
+        106,
+        15029
+      ],
+      "target": [
+        81,
+        106,
+        15029
+      ]
+    },
+    {
+      "store": "UK009",
+      "expected": [
+        80,
+        104,
+        14231
+      ],
+      "target": [
+        80,
+        104,
+        14231
+      ]
+    },
+    {
+      "store": "UK010",
+      "expected": [
+        80,
+        104,
+        14231
+      ],
+      "target": [
+        80,
+        104,
+        14231
+      ]
+    },
+    {
+      "store": "UK011",
+      "expected": [
+        80,
+        104,
+        14231
+      ],
+      "target": [
+        80,
+        104,
+        14231
+      ]
+    },
+    {
+      "store": "UK012",
+      "expected": [
+        81,
+        103,
+        13832
+      ],
+      "target": [
+        81,
+        103,
+        13832
+      ]
+    }
+  ],
+  "missing": [],
+  "extra": [],
+  "field_differences": [
+    {
+      "key": "UK001-1000-1",
+      "field": "sku",
+      "expected": "SKU-CHECK",
+      "target": "SKU-012"
+    }
+  ],
+  "status": "FAIL"
+}

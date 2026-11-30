@@ -1,0 +1,5 @@
+store,receipt,line,trading_day,item,type_code,qty,net_minor,channel_code,change
+1,1000,1,21/11/2026,sku-012,S,3,600,P,U
+2,1001,1,,,,,,,D
+12,1040,1,23/11/2026,sku-040,R,1,399,,I
+8,1040,1,23/11/2026,sku-040,S,2,798,C,I
