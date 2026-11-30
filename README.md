@@ -1,5 +1,32 @@
 # Discount retail POS migration
 
+## Run with live retail data at zero cloud spend
+
+The default live source is the [Open Prices API](https://prices.openfoodfacts.org/), a public Open Food Facts project. The capture fetches up to 100 recent GBP grocery-price observations in descending source ID order. Each observation has a store location, date, barcode or category, and listed price. The captured project evidence covers 49 store locations. The prices can have different unit bases, so the report uses their sum only as a reconciliation checksum.
+
+```sh
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+
+# Fetch the current bounded slice from the public API.
+python live_prices.py capture reports/live/capture.json
+python live_prices.py rehearse reports/live/capture.json
+
+# Replay the exact capture included with the project, without API access.
+python live_prices.py rehearse evidence/live/capture.json
+```
+
+The live mode lands the captured source fields in `price_raw_stage`, maps them into `price_history`, and records the capture hash, ID range and row count in `price_batch_audit`. The older 75% of the capture by ID form the opening load, and the newer 25% form the delta. This rehearses a cutover with actual captured data and a simulated batch boundary. The bounded page represents a sample, and the live delta demonstrates inserts. Use the POS scenario below to test updates, deletes and return rules.
+
+The live mapping preserves the source observation and store IDs, normalizes the date, chooses the barcode or category by item type, converts decimal GBP to integer pence, preserves the duplicate reference and defaults absent price units to `UNSPECIFIED`. Capture retains only the mapping and control fields. The [live report](evidence/live/reconciliation.md) compares row counts and price checksums by store, plus every mapped field. A release event changes the version visible through `serving_prices`. The rehearsal checks both a replay and rollback.
+
+The source is crowdsourced retail price data. Customer sales, store revenue and POS basket quantities are outside its scope. The published dataset is by Open Prices contributors under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). The project makes an on-demand API request and records observation dates separately from the capture timestamp.
+
+With an authorised Snowflake warehouse, use the connection variables described below and run `python live_prices.py --backend snowflake rehearse evidence/live/capture.json` in a fresh dedicated schema. Capturing and rehearsing locally uses no cloud spend. The included evidence was generated on SQLite.
+
+## Simulated POS migration
+
 Rehearse a reporting cutover for a synthetic 12-store UK discount chain. Move historical point-of-sale receipt lines from legacy CSV exports to a warehouse, apply the final insert/update/delete delta, and switch the reporting view only after a finance review.
 
 ## What to inspect
@@ -63,4 +90,4 @@ Use the resulting `SERVING_SALES` view for reporting smoke checks. For local man
 
 “I built and rehearsed a full and incremental POS migration for a simulated 12-store discounter. I translated a mapping workbook into a tested loader, reconciled financial totals and line-level data, and proved that a failed control blocked cutover and rollback restored the prior view. I built a Snowflake execution path and verified the rehearsal locally.”
 
-After an actual Snowflake run, record the warehouse query or run IDs and reconciliation evidence before claiming hands-on execution there. This portfolio exercise gives concrete examples to discuss. The retail data, company, cutover and finance approvals are simulated.
+After an actual Snowflake run, record the warehouse query or run IDs and reconciliation evidence before claiming hands-on execution there. This portfolio exercise gives concrete examples to discuss. The POS transactions, company, cutover and finance approvals are simulated. The separate live run uses public retail price observations.

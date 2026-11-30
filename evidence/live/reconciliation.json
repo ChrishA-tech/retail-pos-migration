@@ -1,0 +1,614 @@
+{
+  "opening": {
+    "version": 1,
+    "capture_sha256": "9cbab8ffe511ec1028d7ca44e1ea041b331f3522bdd91792ccd0ac052ec9c62d",
+    "source_count": 75,
+    "target_count": 75,
+    "stores": [
+      {
+        "location_id": 1908,
+        "source_count": 14,
+        "target_count": 14,
+        "source_gbp_checksum": "17.75",
+        "target_gbp_checksum": "17.75"
+      },
+      {
+        "location_id": 2222,
+        "source_count": 3,
+        "target_count": 3,
+        "source_gbp_checksum": "4.77",
+        "target_gbp_checksum": "4.77"
+      },
+      {
+        "location_id": 3538,
+        "source_count": 2,
+        "target_count": 2,
+        "source_gbp_checksum": "4.00",
+        "target_gbp_checksum": "4.00"
+      },
+      {
+        "location_id": 5655,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "2.35",
+        "target_gbp_checksum": "2.35"
+      },
+      {
+        "location_id": 6834,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.60",
+        "target_gbp_checksum": "1.60"
+      },
+      {
+        "location_id": 6871,
+        "source_count": 16,
+        "target_count": 16,
+        "source_gbp_checksum": "23.42",
+        "target_gbp_checksum": "23.42"
+      },
+      {
+        "location_id": 6883,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "6.99",
+        "target_gbp_checksum": "6.99"
+      },
+      {
+        "location_id": 6891,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.75",
+        "target_gbp_checksum": "1.75"
+      },
+      {
+        "location_id": 6892,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "4.00",
+        "target_gbp_checksum": "4.00"
+      },
+      {
+        "location_id": 6913,
+        "source_count": 2,
+        "target_count": 2,
+        "source_gbp_checksum": "3.94",
+        "target_gbp_checksum": "3.94"
+      },
+      {
+        "location_id": 7002,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "2.25",
+        "target_gbp_checksum": "2.25"
+      },
+      {
+        "location_id": 7010,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "2.07",
+        "target_gbp_checksum": "2.07"
+      },
+      {
+        "location_id": 7023,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.60",
+        "target_gbp_checksum": "1.60"
+      },
+      {
+        "location_id": 7034,
+        "source_count": 2,
+        "target_count": 2,
+        "source_gbp_checksum": "11.50",
+        "target_gbp_checksum": "11.50"
+      },
+      {
+        "location_id": 7042,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "0.79",
+        "target_gbp_checksum": "0.79"
+      },
+      {
+        "location_id": 7084,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "3.50",
+        "target_gbp_checksum": "3.50"
+      },
+      {
+        "location_id": 7101,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.75",
+        "target_gbp_checksum": "1.75"
+      },
+      {
+        "location_id": 7110,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "2.50",
+        "target_gbp_checksum": "2.50"
+      },
+      {
+        "location_id": 7186,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.99",
+        "target_gbp_checksum": "1.99"
+      },
+      {
+        "location_id": 7203,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "0.49",
+        "target_gbp_checksum": "0.49"
+      },
+      {
+        "location_id": 7208,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "2.75",
+        "target_gbp_checksum": "2.75"
+      },
+      {
+        "location_id": 7265,
+        "source_count": 2,
+        "target_count": 2,
+        "source_gbp_checksum": "3.28",
+        "target_gbp_checksum": "3.28"
+      },
+      {
+        "location_id": 7275,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.00",
+        "target_gbp_checksum": "1.00"
+      },
+      {
+        "location_id": 7288,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "3.49",
+        "target_gbp_checksum": "3.49"
+      },
+      {
+        "location_id": 7296,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.97",
+        "target_gbp_checksum": "1.97"
+      },
+      {
+        "location_id": 7345,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "0.39",
+        "target_gbp_checksum": "0.39"
+      },
+      {
+        "location_id": 7400,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "2.50",
+        "target_gbp_checksum": "2.50"
+      },
+      {
+        "location_id": 7401,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "0.89",
+        "target_gbp_checksum": "0.89"
+      },
+      {
+        "location_id": 7505,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "2.95",
+        "target_gbp_checksum": "2.95"
+      },
+      {
+        "location_id": 7545,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.80",
+        "target_gbp_checksum": "1.80"
+      },
+      {
+        "location_id": 7552,
+        "source_count": 2,
+        "target_count": 2,
+        "source_gbp_checksum": "2.24",
+        "target_gbp_checksum": "2.24"
+      },
+      {
+        "location_id": 7558,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "5.75",
+        "target_gbp_checksum": "5.75"
+      },
+      {
+        "location_id": 7587,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.95",
+        "target_gbp_checksum": "1.95"
+      },
+      {
+        "location_id": 7607,
+        "source_count": 6,
+        "target_count": 6,
+        "source_gbp_checksum": "9.70",
+        "target_gbp_checksum": "9.70"
+      },
+      {
+        "location_id": 7626,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "9.99",
+        "target_gbp_checksum": "9.99"
+      }
+    ],
+    "missing": [],
+    "extra": [],
+    "field_differences": [],
+    "status": "PASS"
+  },
+  "final": {
+    "version": 2,
+    "capture_sha256": "9cbab8ffe511ec1028d7ca44e1ea041b331f3522bdd91792ccd0ac052ec9c62d",
+    "source_count": 100,
+    "target_count": 100,
+    "stores": [
+      {
+        "location_id": 1908,
+        "source_count": 17,
+        "target_count": 17,
+        "source_gbp_checksum": "27.98",
+        "target_gbp_checksum": "27.98"
+      },
+      {
+        "location_id": 2222,
+        "source_count": 3,
+        "target_count": 3,
+        "source_gbp_checksum": "4.77",
+        "target_gbp_checksum": "4.77"
+      },
+      {
+        "location_id": 3538,
+        "source_count": 2,
+        "target_count": 2,
+        "source_gbp_checksum": "4.00",
+        "target_gbp_checksum": "4.00"
+      },
+      {
+        "location_id": 5655,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "2.35",
+        "target_gbp_checksum": "2.35"
+      },
+      {
+        "location_id": 6834,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.60",
+        "target_gbp_checksum": "1.60"
+      },
+      {
+        "location_id": 6871,
+        "source_count": 16,
+        "target_count": 16,
+        "source_gbp_checksum": "23.42",
+        "target_gbp_checksum": "23.42"
+      },
+      {
+        "location_id": 6883,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "6.99",
+        "target_gbp_checksum": "6.99"
+      },
+      {
+        "location_id": 6891,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.75",
+        "target_gbp_checksum": "1.75"
+      },
+      {
+        "location_id": 6892,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "4.00",
+        "target_gbp_checksum": "4.00"
+      },
+      {
+        "location_id": 6913,
+        "source_count": 2,
+        "target_count": 2,
+        "source_gbp_checksum": "3.94",
+        "target_gbp_checksum": "3.94"
+      },
+      {
+        "location_id": 7002,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "2.25",
+        "target_gbp_checksum": "2.25"
+      },
+      {
+        "location_id": 7010,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "2.07",
+        "target_gbp_checksum": "2.07"
+      },
+      {
+        "location_id": 7023,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.60",
+        "target_gbp_checksum": "1.60"
+      },
+      {
+        "location_id": 7034,
+        "source_count": 2,
+        "target_count": 2,
+        "source_gbp_checksum": "11.50",
+        "target_gbp_checksum": "11.50"
+      },
+      {
+        "location_id": 7042,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "0.79",
+        "target_gbp_checksum": "0.79"
+      },
+      {
+        "location_id": 7084,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "3.50",
+        "target_gbp_checksum": "3.50"
+      },
+      {
+        "location_id": 7101,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.75",
+        "target_gbp_checksum": "1.75"
+      },
+      {
+        "location_id": 7110,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "2.50",
+        "target_gbp_checksum": "2.50"
+      },
+      {
+        "location_id": 7186,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.99",
+        "target_gbp_checksum": "1.99"
+      },
+      {
+        "location_id": 7203,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "0.49",
+        "target_gbp_checksum": "0.49"
+      },
+      {
+        "location_id": 7208,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "2.75",
+        "target_gbp_checksum": "2.75"
+      },
+      {
+        "location_id": 7265,
+        "source_count": 2,
+        "target_count": 2,
+        "source_gbp_checksum": "3.28",
+        "target_gbp_checksum": "3.28"
+      },
+      {
+        "location_id": 7275,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.00",
+        "target_gbp_checksum": "1.00"
+      },
+      {
+        "location_id": 7288,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "3.49",
+        "target_gbp_checksum": "3.49"
+      },
+      {
+        "location_id": 7296,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.97",
+        "target_gbp_checksum": "1.97"
+      },
+      {
+        "location_id": 7345,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "0.39",
+        "target_gbp_checksum": "0.39"
+      },
+      {
+        "location_id": 7400,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "2.50",
+        "target_gbp_checksum": "2.50"
+      },
+      {
+        "location_id": 7401,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "0.89",
+        "target_gbp_checksum": "0.89"
+      },
+      {
+        "location_id": 7505,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "2.95",
+        "target_gbp_checksum": "2.95"
+      },
+      {
+        "location_id": 7545,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.80",
+        "target_gbp_checksum": "1.80"
+      },
+      {
+        "location_id": 7552,
+        "source_count": 2,
+        "target_count": 2,
+        "source_gbp_checksum": "2.24",
+        "target_gbp_checksum": "2.24"
+      },
+      {
+        "location_id": 7558,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "5.75",
+        "target_gbp_checksum": "5.75"
+      },
+      {
+        "location_id": 7587,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.95",
+        "target_gbp_checksum": "1.95"
+      },
+      {
+        "location_id": 7607,
+        "source_count": 7,
+        "target_count": 7,
+        "source_gbp_checksum": "10.29",
+        "target_gbp_checksum": "10.29"
+      },
+      {
+        "location_id": 7626,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "9.99",
+        "target_gbp_checksum": "9.99"
+      },
+      {
+        "location_id": 7690,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.35",
+        "target_gbp_checksum": "1.35"
+      },
+      {
+        "location_id": 7703,
+        "source_count": 2,
+        "target_count": 2,
+        "source_gbp_checksum": "91.35",
+        "target_gbp_checksum": "91.35"
+      },
+      {
+        "location_id": 7755,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "2.09",
+        "target_gbp_checksum": "2.09"
+      },
+      {
+        "location_id": 7783,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "0.49",
+        "target_gbp_checksum": "0.49"
+      },
+      {
+        "location_id": 7798,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.00",
+        "target_gbp_checksum": "1.00"
+      },
+      {
+        "location_id": 7822,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "4.50",
+        "target_gbp_checksum": "4.50"
+      },
+      {
+        "location_id": 7875,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.35",
+        "target_gbp_checksum": "1.35"
+      },
+      {
+        "location_id": 7876,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "6.20",
+        "target_gbp_checksum": "6.20"
+      },
+      {
+        "location_id": 7914,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.99",
+        "target_gbp_checksum": "1.99"
+      },
+      {
+        "location_id": 7941,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "20.99",
+        "target_gbp_checksum": "20.99"
+      },
+      {
+        "location_id": 7986,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "0.99",
+        "target_gbp_checksum": "0.99"
+      },
+      {
+        "location_id": 8027,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "3.79",
+        "target_gbp_checksum": "3.79"
+      },
+      {
+        "location_id": 8028,
+        "source_count": 1,
+        "target_count": 1,
+        "source_gbp_checksum": "1.34",
+        "target_gbp_checksum": "1.34"
+      },
+      {
+        "location_id": 8031,
+        "source_count": 7,
+        "target_count": 7,
+        "source_gbp_checksum": "20.01",
+        "target_gbp_checksum": "20.01"
+      }
+    ],
+    "missing": [],
+    "extra": [],
+    "field_differences": [],
+    "status": "PASS"
+  }
+}
